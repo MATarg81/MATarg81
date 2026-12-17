@@ -4,7 +4,9 @@
 
 **Linux Systems Administrator** · Santa Fe, Argentina · [LinkedIn](https://www.linkedin.com/in/matiastula/)
 
-I manage Linux servers and networks for a hospital management platform.undefined workloads from CentOS 7 to Rocky Linux 9 and handle patching, backups and TLS certificates.
+I manage Linux servers and networks for a hospital management platform. I also provide application support to healthcare professionals and administrative staff. I troubleshoot login and appointment scheduling issues and use SQL to investigate problems with imaging studies in PACS. When a fix requires code changes, I coordinate with the development team.
+
+I migrated WildFly workloads from CentOS 7 to Rocky Linux 9 and handle patching, backups and TLS certificates.
 
 I deployed Zabbix for monitoring, Wazuh for security event analysis and Ansible for automation. I also implemented Google Cloud Identity as the source of truth for identities and deployed FreeIPA.
 
