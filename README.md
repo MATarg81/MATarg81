@@ -4,7 +4,9 @@
 
 **Administrador de sistemas Linux** · Santa Fe, Argentina · [LinkedIn](https://www.linkedin.com/in/matiastula/)
 
-Trabajo con servidores Linux, redes y servicios en producción. Implementé Zabbix para monitorear infraestructura y Wazuh para analizar eventos de seguridad. También uso Bash para automatizar tareas de administración.
+Administro servidores Linux y redes para una plataforma de gestión hospitalaria. Migré todos los servidores que usaban CentOS 7 a Rocky Linux 9 y me ocupo del parcheo, las copias de seguridad y los certificados TLS.
+
+Implementé Zabbix para monitoreo, Wazuh para análisis de eventos de seguridad y Ansible para automatización. También implementé Google Cloud Identity como fuente de referencia para las identidades y desplegué FreeIPA.
 
 Me interesan las operaciones de red **(NOC)** y el análisis de alertas de seguridad **(SOC)**. Cuando investigo una alerta, empiezo por determinar qué servicio está afectado, a quiénes alcanza el problema y qué evidencia tengo para explicarlo.
 
@@ -21,8 +23,9 @@ Dos ejercicios con datos simulados. En cada caso explico qué revisaría, qué c
 
 | Área | Tecnologías |
 | --- | --- |
-| Sistemas y automatización | Linux, Bash, systemd, Docker, Proxmox VE |
+| Sistemas y automatización | Rocky Linux, Bash, Ansible, systemd, Docker, Proxmox VE |
 | Monitoreo y métricas | Zabbix, Prometheus, Grafana |
-| Seguridad e identidades | Wazuh, FreeIPA |
-| Redes y conectividad | MikroTik, WireGuard, OpenVPN |
+| Seguridad e identidades | Wazuh, OpenCTI, Google Cloud Identity, FreeIPA |
+| Redes y conectividad | MikroTik, WireGuard, OpenVPN, HAProxy |
+| Gestión de servicios IT | GLPI, Jira |
 | Bases de datos y desarrollo | PostgreSQL, Git, JavaScript, React |
