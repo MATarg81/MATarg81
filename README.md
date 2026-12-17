@@ -4,7 +4,9 @@
 
 **Administrador de sistemas Linux** · Santa Fe, Argentina · [LinkedIn](https://www.linkedin.com/in/matiastula/)
 
-Administro servidores Linux y redes para una plataforma de gestión hospitalaria. Migré cargas de trabajo de WildFly de CentOS 7 a Rocky Linux 9 y me ocupo del parcheo, las copias de seguridad y los certificados TLS.
+Administro servidores Linux y redes para una plataforma de gestión hospitalaria. También doy soporte a profesionales de la salud y personal administrativo. Resuelvo problemas de acceso y de gestión de turnos, y uso consultas SQL para verificar incidencias con estudios de diagnóstico por imágenes en PACS. Cuando hace falta modificar la aplicación, coordino la resolución con el equipo de desarrollo.
+
+Migré cargas de trabajo de WildFly de CentOS 7 a Rocky Linux 9 y me ocupo del parcheo, las copias de seguridad y los certificados TLS.
 
 Implementé Zabbix para monitoreo, Wazuh para análisis de eventos de seguridad y Ansible para automatización. También implementé Google Cloud Identity como fuente de referencia para las identidades y desplegué FreeIPA.
 
